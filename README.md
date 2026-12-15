@@ -35,7 +35,7 @@
     <img src="./assets/about.svg" alt="Junior software developer. I build software people can download and use. Mostly Python, also Java and Android, and Next.js for the web." width="760">
   </picture>
   <p>
-    I build software people can download and use.<br>
+    <br>
     Mostly <b>Python</b>, also <b>Java</b> and <b>Android</b>, and <b>Next.js</b> for the web.
   </p>
 </div>
