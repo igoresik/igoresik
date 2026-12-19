@@ -6,7 +6,7 @@
   </picture>
 </div>
 
-<h3 align="center">📍 Erasmus intern in Cork.</h3>
+<h3 align="center">📍 Based in Portugal.</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/georgyesik/"><img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn" /></a>
