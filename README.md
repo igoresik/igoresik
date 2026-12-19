@@ -24,9 +24,9 @@
   </picture>
   <br><br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/about.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
-    <img src="./assets/about.svg" alt="Junior software developer. I build software people can download and use. Mostly Python, also Java and Android, and Next.js for the web." width="760">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg?v=2">
+    <img src="./assets/about.svg?v=2" alt="Junior software developer. I build software people can download and use. Mostly Python, also Java and Android, and Next.js for the web." width="760">
   </picture>
 </div>
 
